@@ -33,9 +33,7 @@ let nextId = 4;
 
 // function responsible for sending json responses
 function sendJSON(res, statusCode, data) {
-    res.writeHead(statusCode, {
-        'Content-Type': 'application/json'
-    });
+    res.writeHead(statusCode);
 
     res.end(JSON.stringify(data, null, 2));
 }
